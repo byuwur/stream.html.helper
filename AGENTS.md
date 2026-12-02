@@ -9,10 +9,9 @@
 
 Use the context already available when it is sufficient for the task. When more context is needed, consult the relevant sections in this order.
 
-1. [README.md](./README.md).
-2. [CODING_STANDARDS.md](CODING_STANDARDS.md).
-3. [CONTRIBUTING.md](CONTRIBUTING.md).
-4. Relevant project-specific documentation and the existing implementation, callers, and tests. For framework changes, read its documented application layout and runtime contracts where available.
+1. [CODING_STANDARDS.md](CODING_STANDARDS.md).
+2. [CONTRIBUTING.md](CONTRIBUTING.md).
+3. Relevant project-specific documentation and the existing implementation, callers, and tests. For framework changes, read its documented application layout and runtime contracts where available.
 
 `CODING_STANDARDS.md` is the canonical engineering policy. Start with the active repository's guidance and use the corresponding `.codex` guidance to fill gaps. Disclose any material uncertainty that remains.
 

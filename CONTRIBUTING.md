@@ -9,7 +9,7 @@
 
 Contributions that solve real problems, improve usability, clarify behavior, or simplify maintenance are welcome. Keep the work focused, understandable, and verifiable.
 
-Use [README.md](README.md) for project setup and [CODING_STANDARDS.md](CODING_STANDARDS.md) for engineering policy. This guide covers contributions submitted for review. For direct work in the maintainer's checkout, see [AGENTS.md](AGENTS.md). Follow any explicit repository requirements, templates, and supported environments.
+This repository contains the project guidance, license, and GitHub funding configuration. See [CODING_STANDARDS.md](CODING_STANDARDS.md) for engineering policy. This guide covers contributions submitted for review. For direct work in the maintainer's checkout, see [AGENTS.md](AGENTS.md). Follow any explicit repository requirements, templates, and supported environments.
 
 ## Report a problem or propose a change
 
